@@ -3,15 +3,13 @@
 A lighter, simpler launcher for the UniCraft Minecraft server. You log in with **your own** account
 and play with **your own** mods — the launcher handles the rest.
 
-> **Download it from the [Releases](../../releases) tab.**
-
 ## Why it's better than the official launcher
 
 - **Lightweight & fast** — a single small native program, not a heavy desktop app that sits in the
   background.
 - **One screen** — type your UniCraft username and password, press Play. Nothing else to configure.
 - **Zero setup** — it downloads the right Minecraft version, the required Java, the game files, and
-  Fabric API automatically on first launch. No installing Java, no picking versions, no manual mods.
+  Fabric API automatically on first launch. No installing Java, no picking versions.
 - **Server already added** — UniCraft shows up in your in-game Multiplayer list on its own.
 - **Your own mods just work** — drop any Fabric mod (voice chat, etc.) in the mods folder.
 - **Respects your privacy** — it keeps your personal and device details to yourself.
